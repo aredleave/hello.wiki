@@ -1,0 +1,6 @@
+header
+headerheaderheaderheaderheaderheaderheaderheaderheaderheaderheader
+body
+Welcome to the hello wiki!Welcome to the hello wiki!Welcome to the hello wiki!Welcome to the hello wiki!Welcome to the hello wiki!Welcome to the hello wiki!
+footer
+footerfooterfooterfooterfooterfooterfooterfooterfooterfooterfooterfooterfooterfooterfooterfooterfooterfooterfooterfooterfooterfooterfooterfooterfooterfooter
